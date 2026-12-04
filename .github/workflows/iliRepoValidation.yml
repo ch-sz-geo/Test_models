@@ -22,7 +22,7 @@ jobs:
         uses: actions/setup-java@v5
         with:
           java-version: '25'
-          distribution: 'termurin'
+          distribution: 'temurin'
       - name: ili2cInstalation
         uses: ch-sz-geo/interlis-setup-action/setup-iliCompiler@v2
         with:
